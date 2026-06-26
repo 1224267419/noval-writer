@@ -1,0 +1,4 @@
+interface:
+  display_name: "番茄短篇小说"
+  short_description: "为番茄短篇完成选题、标题、大纲、正文与审核全流程工作流"
+  default_prompt: "Use $fanqie-short-story to 为番茄短篇小说生成选题、标题、大纲、正文计划或审核意见。"
