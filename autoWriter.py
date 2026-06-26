@@ -46,7 +46,8 @@ DISALLOWED_TOOLS = (
 )
 
 CLAUDE_CMD = [
-    r"C:\Users\admin\AppData\Local\Microsoft\WinGet\Links\claude.exe",
+    #这里改成本地claude位置
+    r" claude.exe",
     "-p",
     "--disallowedTools",
     ",".join(DISALLOWED_TOOLS),
